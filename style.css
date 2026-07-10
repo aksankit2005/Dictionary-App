@@ -1,0 +1,94 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#667eea,#764ba2);
+    padding:20px;
+}
+
+.container{
+    width:100%;
+    max-width:500px;
+    background:#fff;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.2);
+}
+
+h1{
+    text-align:center;
+    margin-bottom:25px;
+    color:#333;
+}
+
+.search-box{
+    display:flex;
+    gap:10px;
+}
+
+.search-box input{
+    flex:1;
+    padding:12px;
+    border:2px solid #ddd;
+    border-radius:8px;
+    outline:none;
+    font-size:16px;
+}
+
+.search-box input:focus{
+    border-color:#667eea;
+}
+
+.search-box button{
+    padding:12px 20px;
+    border:none;
+    background:#667eea;
+    color:white;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:16px;
+    transition:0.3s;
+}
+
+.search-box button:hover{
+    background:#4f5bd5;
+}
+
+.result{
+    margin-top:25px;
+    padding:20px;
+    background:#f8f9fa;
+    border-radius:10px;
+}
+
+.result h2{
+    color:#333;
+    margin-bottom:10px;
+}
+
+#meaning{
+    color:#555;
+    line-height:1.6;
+    margin-bottom:10px;
+}
+
+#part-of-speech{
+    color:#667eea;
+    font-weight:bold;
+    margin-bottom:10px;
+}
+
+#example{
+    font-style:italic;
+    color:#777;
+    border-left:4px solid #667eea;
+    padding-left:10px;
+}
